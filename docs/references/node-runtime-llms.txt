@@ -1,0 +1,7 @@
+给 coding agent 的运行时参考：
+
+- 运行时：Node.js 24，原生提供 fetch、node:test 和 ECMAScript modules。
+- 依赖策略：在真实需求出现前，优先使用内建模块，避免过早引入第三方包。
+- 校验策略：在传输边界和领域边界都做输入校验。
+- 可观测性策略：保留结构化 JSON 日志与可检查的 metrics 接口。
+- 架构策略：provider 由 app wiring 注入，领域包内部不要直接 import provider 实现。

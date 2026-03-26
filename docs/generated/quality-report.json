@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-03-26T12:57:56.252Z",
+  "totalScore": 100,
+  "metrics": [
+    {
+      "name": "系统记录",
+      "weight": 20,
+      "passed": true,
+      "score": 20,
+      "note": "入口地图、规格与计划都已版本化沉淀在仓库中。"
+    },
+    {
+      "name": "架构护栏",
+      "weight": 20,
+      "passed": true,
+      "score": 20,
+      "note": "层次边界与 provider 注入已经被编码为可检查约束。"
+    },
+    {
+      "name": "反馈回路",
+      "weight": 20,
+      "passed": true,
+      "score": 20,
+      "note": "仓库可以在本地与 CI 中自我验证。"
+    },
+    {
+      "name": "可观测性",
+      "weight": 20,
+      "passed": true,
+      "score": 20,
+      "note": "运行时暴露了可检查的健康状态与遥测信息。"
+    },
+    {
+      "name": "漂移治理",
+      "weight": 20,
+      "passed": true,
+      "score": 20,
+      "note": "仓库可以检测文档老化并发布质量评分。"
+    }
+  ]
+}

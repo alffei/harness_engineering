@@ -1,0 +1,22 @@
+{
+  "name": "harness-engineering-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An agent-native harness engineering starter with structured docs, layered architecture, executable guardrails, evals, and CI.",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js",
+    "test": "node --test",
+    "generate:docs": "node scripts/generate-domain-schema.mjs",
+    "lint:arch": "node scripts/check-architecture.mjs",
+    "lint:docs": "node scripts/check-docs.mjs",
+    "docs:garden": "node scripts/doc-gardener.mjs",
+    "eval": "node scripts/run-evals.mjs",
+    "quality:score": "node scripts/quality-score.mjs",
+    "verify": "npm run generate:docs && npm run lint:arch && npm run lint:docs && npm run test && npm run eval && npm run quality:score"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

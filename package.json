@@ -14,7 +14,7 @@
     "docs:garden": "node scripts/doc-gardener.mjs",
     "eval": "node scripts/run-evals.mjs",
     "quality:score": "node scripts/quality-score.mjs",
-    "verify": "npm run generate:docs && npm run lint:arch && npm run lint:docs && npm run test && npm run eval && npm run quality:score"
+    "verify": "npm run generate:docs && npm run lint:arch && npm run lint:docs && npm run docs:garden && npm run test && npm run eval && npm run quality:score"
   },
   "engines": {
     "node": ">=24"

@@ -1,5 +1,10 @@
 # Harness Engineering Template
 
+Status: current
+Updated: 2026-03-27
+Owner: engineering
+Purpose: Introduce the English version of this starter repository and explain how it turns harness engineering principles into a practical project template.
+
 [中文](./README.md)
 
 An agent-native starter repository for building reliable AI coding workflows.

@@ -5,7 +5,7 @@ Updated: 2026-03-26
 Owner: engineering
 Purpose: Record the initial plan, decisions, and outcomes for bootstrapping this harness engineering template.
 
-本 ExecPlan 依照 [docs/PLANS.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/PLANS.md) 维护。未来的贡献者应该只读这份文档，就能理解这个仓库为何被搭成现在的样子。
+本 ExecPlan 依照 [docs/PLANS.md](../../PLANS.md) 维护。未来的贡献者应该只读这份文档，就能理解这个仓库为何被搭成现在的样子。
 
 ## Purpose / Big Picture（目标与全局）
 

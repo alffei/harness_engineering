@@ -5,7 +5,7 @@ Updated: 2026-03-26
 Owner: engineering
 Purpose: Define the rubric used to score repository readiness and detect harness drift over time.
 
-当前评分由 [scripts/quality-score.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/quality-score.mjs) 生成，并写入 [docs/generated/quality-report.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/generated/quality-report.md)。
+当前评分由 [scripts/quality-score.mjs](../scripts/quality-score.mjs) 生成，并写入 [docs/generated/quality-report.md](./generated/quality-report.md)。
 
 ## 评分维度
 

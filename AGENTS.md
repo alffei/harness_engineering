@@ -11,17 +11,17 @@ Purpose: Provide a stable map for coding agents working in this repository.
 
 在进行非平凡修改前，按这个顺序读取：
 
-1. [README.md](/Users/chenpf/Documents/workspace/harness_engineering/README.md)
-2. [ARCHITECTURE.md](/Users/chenpf/Documents/workspace/harness_engineering/ARCHITECTURE.md)
-3. [docs/design-docs/core-beliefs.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/design-docs/core-beliefs.md)
-4. [docs/PRODUCT_SENSE.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/PRODUCT_SENSE.md)
-5. [docs/QUALITY_SCORE.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/QUALITY_SCORE.md)
+1. [README.md](./README.md)
+2. [ARCHITECTURE.md](./ARCHITECTURE.md)
+3. [docs/design-docs/core-beliefs.md](./docs/design-docs/core-beliefs.md)
+4. [docs/PRODUCT_SENSE.md](./docs/PRODUCT_SENSE.md)
+5. [docs/QUALITY_SCORE.md](./docs/QUALITY_SCORE.md)
 
-更深入的上下文从 [docs/design-docs/index.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/design-docs/index.md) 和 [docs/product-specs/index.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/product-specs/index.md) 进入。
+更深入的上下文从 [docs/design-docs/index.md](./docs/design-docs/index.md) 和 [docs/product-specs/index.md](./docs/product-specs/index.md) 进入。
 
 ## 计划（Planning）
 
-如果改动跨多个文件、引入新架构、实现周期较长，或需要多轮推进，就在 [docs/exec-plans/](/Users/chenpf/Documents/workspace/harness_engineering/docs/exec-plans) 下创建或更新 ExecPlan，并遵守 [docs/PLANS.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/PLANS.md)。
+如果改动跨多个文件、引入新架构、实现周期较长，或需要多轮推进，就在 [docs/exec-plans/](./docs/exec-plans/) 下创建或更新 ExecPlan，并遵守 [docs/PLANS.md](./docs/PLANS.md)。
 
 ExecPlan 是活文档。推进过程中持续维护 `Progress`、`Surprises & Discoveries`、`Decision Log`、`Outcomes & Retrospective` 这几个章节。
 
@@ -38,9 +38,9 @@ ExecPlan 是活文档。推进过程中持续维护 `Progress`、`Surprises & Di
 
 ## 常用命令
 
-在 `/Users/chenpf/Documents/workspace/harness_engineering` 下运行：
+在仓库根目录下运行：
 
-- `npm run verify`：生成文档并执行 guardrail、测试、eval、质量评分。
+- `npm run verify`：生成文档并执行 guardrail、文档整理、测试、eval、质量评分。
 - `npm start`：以 `PORT` 或默认 `3000` 启动示例应用。
 - `npm run docs:garden`：扫描陈旧或缺失元数据的文档。
 - `node scripts/run-evals.mjs`：直接运行可观察结果导向的验收场景。
@@ -51,14 +51,14 @@ ExecPlan 是活文档。推进过程中持续维护 `Progress`、`Surprises & Di
 - 领域代码只能依赖同一领域中更早的层，或者共享 `src/utils`。
 - provider 实现集中在 `src/providers`，由 `src/app/wiring.js` 负责接线。
 - 这个模板不允许跨领域 import。
-- 这些规则由 [scripts/check-architecture.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/check-architecture.mjs) 强制执行。
+- 这些规则由 [scripts/check-architecture.mjs](./scripts/check-architecture.mjs) 强制执行。
 
 ## 文档护栏
 
 - Markdown 文档必须带 `Status`、`Updated`、`Owner`、`Purpose` 元数据。
 - 索引文档必须链接到子文档。
-- 生成式文档统一放在 [docs/generated/](/Users/chenpf/Documents/workspace/harness_engineering/docs/generated)。
-- 文档新鲜度由 [scripts/check-docs.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/check-docs.mjs) 检查。
+- 生成式文档统一放在 [docs/generated/](./docs/generated/)。
+- 文档新鲜度由 [scripts/check-docs.mjs](./scripts/check-docs.mjs) 检查。
 
 ## 完成定义
 

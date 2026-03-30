@@ -37,7 +37,8 @@ Purpose: Define the repository-level structure and dependency rules that keep th
 
 ## 护栏
 
-- [scripts/check-architecture.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/check-architecture.mjs) 负责校验层次与 import 方向。
-- [scripts/check-docs.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/check-docs.mjs) 负责校验文档质量与新鲜度。
-- [scripts/run-evals.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/run-evals.mjs) 负责校验用户可观察行为。
-- [scripts/quality-score.mjs](/Users/chenpf/Documents/workspace/harness_engineering/scripts/quality-score.mjs) 负责生成机器可读的质量快照。
+- [scripts/check-architecture.mjs](./scripts/check-architecture.mjs) 负责校验层次与 import 方向。
+- [scripts/check-docs.mjs](./scripts/check-docs.mjs) 负责校验文档质量与新鲜度。
+- [scripts/doc-gardener.mjs](./scripts/doc-gardener.mjs) 负责扫描陈旧元数据与工作区相关的文档路径。
+- [scripts/run-evals.mjs](./scripts/run-evals.mjs) 负责校验用户可观察行为。
+- [scripts/quality-score.mjs](./scripts/quality-score.mjs) 负责生成机器可读的质量快照。

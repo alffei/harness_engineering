@@ -1,12 +1,18 @@
 import path from "node:path";
 import { collectFiles, parseMetadata, readText } from "./lib/doc-metadata.mjs";
+import { findWorkspaceAbsolutePathMatches } from "./lib/doc-link-hygiene.mjs";
 
 const rootDirectory = process.cwd();
 const docsDirectory = path.join(rootDirectory, "docs");
 const now = new Date();
 const staleThresholdDays = 90;
 
-const markdownFiles = await collectFiles(docsDirectory, (filePath) => filePath.endsWith(".md"));
+const markdownFiles = [
+  ...(await collectFiles(docsDirectory, (filePath) => filePath.endsWith(".md"))),
+  ...["AGENTS.md", "ARCHITECTURE.md", "README.md", "README.en.md"].map((filePath) =>
+    path.join(rootDirectory, filePath)
+  )
+];
 const issues = [];
 
 for (const filePath of markdownFiles) {
@@ -26,6 +32,10 @@ for (const filePath of markdownFiles) {
     issues.push(`${relativePath}: older than ${staleThresholdDays} days.`);
   }
 
+  const absolutePathMatches = findWorkspaceAbsolutePathMatches(contents);
+  if (absolutePathMatches.length > 0) {
+    issues.push(`${relativePath}: replace workspace-specific absolute paths with relative links.`);
+  }
 }
 
 if (issues.length === 0) {

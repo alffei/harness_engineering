@@ -1,5 +1,6 @@
 import path from "node:path";
 import { collectFiles, parseMetadata, readText } from "./lib/doc-metadata.mjs";
+import { findWorkspaceAbsolutePathMatches } from "./lib/doc-link-hygiene.mjs";
 
 const rootDirectory = process.cwd();
 const today = new Date();
@@ -109,6 +110,20 @@ for (const section of [
 const docFiles = await collectFiles(path.join(rootDirectory, "docs"), (filePath) => filePath.endsWith(".md"));
 if (docFiles.length < 10) {
   errors.push("docs/: expected a richer system of record, found too few documents.");
+}
+
+const rootMarkdownFiles = ["AGENTS.md", "ARCHITECTURE.md", "README.md", "README.en.md"].map((filePath) =>
+  path.join(rootDirectory, filePath)
+);
+for (const filePath of [...docFiles, ...rootMarkdownFiles]) {
+  const contents = await readText(filePath);
+  const matches = findWorkspaceAbsolutePathMatches(contents);
+
+  if (matches.length > 0) {
+    errors.push(
+      `${path.relative(rootDirectory, filePath)}: replace workspace-specific absolute paths with relative links. Found ${matches.join(", ")}`
+    );
+  }
 }
 
 if (errors.length > 0) {

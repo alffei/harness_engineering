@@ -7,4 +7,4 @@ Purpose: Index the user-facing behavior documents that define product intent for
 
 ## 规格列表
 
-- [work-items-demo.md](/Users/chenpf/Documents/workspace/harness_engineering/docs/product-specs/work-items-demo.md)：示例 work item 应用的行为合同。
+- [work-items-demo.md](./work-items-demo.md)：示例 work item 应用的行为合同。
